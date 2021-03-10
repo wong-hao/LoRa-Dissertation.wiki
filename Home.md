@@ -1,1 +1,3 @@
-Welcome to the LoRa-Dissertation wiki!
+### 1 特点
+1. LoRa多
+2. LoRaWAN简单
